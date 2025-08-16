@@ -1,0 +1,16 @@
+# Ignore Python virtual environment folders
+venv/
+.venv/
+env/
+/venv
+ENV/
+
+# Ignore common Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore VS Code workspace settings
+.vscode/
+
+# Ignore model checkpoints (optional)
